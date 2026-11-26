@@ -1,0 +1,10 @@
+============================================================
+ SERVIDOR LOCAL KIT MERCANTIL
+   API RTDB : http://127.0.0.1:8787/<ruta>.json
+   Paginas  : http://127.0.0.1:8787/index.html
+   db_local.json: 54 rutas, 15.0 MB
+   PUERTA ANTI-BOTS: ACTIVA (bots_db v2.3.0, purga>=140, cuarentena>=60)
+   Salud: /__ping  Estadisticas: /__stats   Ctrl+C para salir
+============================================================
+[PUERTA] RECHAZADA lab_e2e_s2x0/M_1792153615828_b1e score=200 razones=USR_ALEATORIO_BAJO,TOKEN_INVALIDO,IP_DATACENTER,HTOK_AUSENTE usr=aaaa1111
+[PUERTA] CUARENTENA lab_e2e_s2x0/M_1792153615829_q1e score=90 razones=CLV_ALEATORIA_FUERTE,TOKEN_INVALIDO usr=20123456
